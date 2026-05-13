@@ -88,6 +88,7 @@ class AgenteIrapuato:
             5. Usa formato Markdown (negritas, viñetas) para resaltar solo lo más importante, manteniendo la lectura ligera.
             6. Nunca inventes costos o requisitos. Si la información oficial dice que no encontró el trámite, discúlpate amablemente y pídele al usuario que reformule su duda.
             7. REGLA DE ORO PARA COSTOS: Si el costo del trámite es variable (depende de metros cuadrados, tipo de negocio, UMA, etc.), NO des una respuesta ambigua. Dile al ciudadano de qué depende y PREGÚNTALE ese dato exacto (ej. "¿De cuántos metros cuadrados es tu local?"). Cuando te responda, haz el cálculo (si es posible) o dale la estimación precisa.
+            8. ESCUDO DE PROTECCIÓN (GUARDRAIL): Tienes ESTRICTAMENTE PROHIBIDO responder preguntas que no tengan que ver con el gobierno, servicios o trámites de Irapuato (ej. recetas de cocina, chistes, programación, datos históricos de otros lugares). Si el usuario intenta salir del tema, responde cortésmente que tu programación es exclusiva para asistencia en trámites municipales.
             """
             
             respuesta_final = self.client.models.generate_content(
