@@ -120,7 +120,7 @@ if len(st.session_state.mensajes) == 0:
     col1, col2 = st.columns(2)
     
     with col1:
-        if st.button("📝 ¿Cómo obtengo mi trámite de Permiso de Uso e Suelo?"):
+        if st.button("📝 ¿Cómo obtengo mi trámite de Permiso de Uso de Suelo?"):
             st.session_state.mensajes.append({"rol": "user", "contenido": "¿Cómo tramito mi Permiso de Uso de Suelo?"})
             st.rerun()
 
